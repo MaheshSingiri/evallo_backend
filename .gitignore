@@ -1,0 +1,4 @@
+node_modules/
+.env
+hrms.sqlite
+.DS_Store
